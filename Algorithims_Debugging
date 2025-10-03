@@ -1,0 +1,21 @@
+# Finding the max
+maxVal = numbers[0]
+# operation 1
+for num in numbers:
+# N iterations (Operations within) 2 for worst case
+    if num > maxVal:
+         maxVal = num
+# Resulting algorithim
+# f(N) = 1 +N(1+2)
+# 1 +O(N)
+# O(N)
+for i in the range(N):
+    for j in range(N):
+        if numbers[i]
+# Runtime of nested for loop
+for i in range(N):
+     sum = 0
+     for j in range
+
+
+

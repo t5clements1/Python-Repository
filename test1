@@ -1,0 +1,26 @@
+import sqlite3
+
+# Connect to the SQLite database or create it if it doesn't exist
+database = sqlite3.connect('store_inventory.db')
+
+# Create a cursor object to interact with the database
+cursor = database.cursor()
+
+# Create the 'GROCERY' table if it doesn't exist
+cursor.execute('''CREATE TABLE IF NOT EXISTS GROCERY (
+                ID INTEGER PRIMARY KEY,
+                NAME TEXT,
+                PRICE REAL,
+                QUANTITY INTEGER
+            )''')
+
+# Insert data into the 'GROCERY' table
+cursor.execute("INSERT INTO GROCERY (ID, NAME, PRICE, QUANTITY) VALUES (1, 'Egg', 2.0, 23)")
+cursor.execute("INSERT INTO GROCERY (ID, NAME, PRICE, QUANTITY) VALUES (2, 'Milk', 4.0, 30)")
+cursor.execute("INSERT INTO GROCERY (ID, NAME, PRICE, QUANTITY) VALUES (3, 'Rice', 19.99, 10)")
+
+# Commit the changes to the database
+database.commit()
+
+# Close the database connection
+database.close()

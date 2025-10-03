@@ -1,0 +1,1 @@
+cursor.executemany('''INSERT INTO GROCERY (ProductID, ProductName, UnitPrice, Quantity) VALUES (?, ?, ?, ?)''', products)
